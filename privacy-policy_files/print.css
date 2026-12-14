@@ -1,0 +1,23 @@
+@charset "utf-8";
+@page {
+  size: A4;
+}
+
+html {
+/*    transform: scale(0.9); */
+  }
+html, body {width: auto;min-width: 980px;}
+
+#header, #footer, #contentment, .sidebar .lnb.depth2 {display:none}
+.sub .sidebar > .inner > .h2-title strong {
+    background: #fff !important;
+    height: auto;
+    padding:0;
+    color: #111 !important;
+    text-shadow: none !important;
+}
+.sub .sidebar > .inner .lnb.depth3 {padding-top:1em; padding-bottom:0.5em}
+	.table-responsive table, .table-responsive iframe{ width:100% !important;}
+	.table-responsive {
+		overflow: hidden !important;
+	}
