@@ -1651,12 +1651,12 @@ display: inline-flex; align-items: center; justify-content: center; column-gap: 
 .privacy .section-info { background: none; padding: 0 25px 1em 25px; }
 .privacy_labeling { width: 99.9%; margin-bottom: 30px; border-top: 3px #001ec3 solid; border-left: 1px #dadada solid; overflow: hidden; }
 .privacy_labeling li { float: left; border-right: 1px #dadada solid; padding: 150px 20px 30px 20px; text-align: center; width: 33.3%; border-bottom: 1px #dadada solid; }
-.privacy_labeling li:nth-child(1) { background: url("/nfa/operationguide/personalInfo/a1_b.jpg") center 30px no-repeat; width: 33.4%; }
-.privacy_labeling li:nth-child(2) { background: url("/nfa/operationguide/personalInfo/b2_b.jpg") center 30px no-repeat; }
-.privacy_labeling li:nth-child(3) { background: url("/nfa/operationguide/personalInfo/b10_b.jpg") center 30px no-repeat; }
-.privacy_labeling li:nth-child(4) { background: url("/nfa/operationguide/personalInfo/b8_b.jpg") center 30px no-repeat; width: 33.4%; }
-.privacy_labeling li:nth-child(5) { background: url("/nfa/operationguide/personalInfo/b9_b.jpg") center 30px no-repeat; }
-.privacy_labeling li:nth-child(6) { background: url("/nfa/operationguide/personalInfo/c11_b.jpg") center 30px no-repeat; }
+.privacy_labeling li:nth-child(1) { background: url("./a1_b.jpg") center 30px no-repeat; width: 33.4%; }
+.privacy_labeling li:nth-child(2) { background: url("./b2_b.jpg") center 30px no-repeat; }
+.privacy_labeling li:nth-child(3) { background: url("./b10_b.jpg") center 30px no-repeat; }
+.privacy_labeling li:nth-child(4) { background: url("./b8_b.jpg") center 30px no-repeat; width: 33.4%; }
+.privacy_labeling li:nth-child(5) { background: url("./b9_b.jpg") center 30px no-repeat; }
+.privacy_labeling li:nth-child(6) { background: url("./c11_b.jpg") center 30px no-repeat; }
 .privacy_list { width: 100%; border-top: 3px #001ec3 solid; margin-bottom: 50px; }
 .privacy_list a { display: block; line-height: 1.5; border-bottom: 1px #dadada solid; padding: 10px 20px 10px 40px; position: relative; }
 .privacy_list a::before { position: absolute; left: 30px; top: 22px; width: 5px; height: 1px; background: #808080; content: ''; }
